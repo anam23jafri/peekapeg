@@ -15,31 +15,40 @@
 <body>
 <main>
   <h1>Peek-a-Peg privacy policy</h1>
-  <p class="muted">Effective 28 November 2026 · updated 29 November 2026 for voice chat</p>
+  <p class="muted">Effective 28 November 2026 · updated 29 November 2026 for voice chat and Google sign-in</p>
 
   <p>Peek-a-Peg is a colour memory game made by <strong>Anam Jafri</strong> ("we"). You can play on one phone with friends, or online against one other player. This policy covers the Peek-a-Peg apps for Android and iOS. The game is meant for players aged 13 and over.</p>
 
   <h2>Playing on one phone</h2>
-  <p>Nothing leaves your device. The app remembers a few choices so they're ready next time: number of players and settings (sounds, talking, showing colours at the start, voice chat, the board and video sizes). Uninstalling the app removes them.</p>
+  <p>Nothing leaves your device. The app remembers a few choices so they're ready next time: number of players and settings (sounds, talking, showing colours at the start, voice chat, the board and video sizes). Uninstalling the app removes them, unless you signed in with Google (below).</p>
 
   <h2>Online games</h2>
   <p>Online play is optional. Nothing is sent until you open "Online". When you do, the game connects to Google Firebase, a service we use to pass the game between the two phones:</p>
   <ul>
-    <li><strong>A random guest ID.</strong> Firebase creates it the first time you play online and it stays on your device. It isn't linked to your name, email, contacts or advertising ID. There are no accounts.</li>
+    <li><strong>A random guest ID.</strong> Firebase creates it the first time you play online and it stays on your device. Unless you sign in with Google (below), it isn't linked to your name, email, contacts or advertising ID.</li>
     <li><strong>The game itself:</strong> the board, each roll of the die and each peg you peek under, so your rival's phone can show them.</li>
     <li><strong>What your rival sees:</strong> your moves and an animal picture (bear or bunny). No names and no text messages. If voice chat is on, you can also talk to each other (see below).</li>
   </ul>
   <p>A game's data is deleted when the game ends: when a player leaves, or after a player has lost their connection for more than 90 seconds. (If both phones lose their connection at the same moment, the leftover record, two random guest IDs and the shuffled board, can stay on the server.) Firebase also processes your IP address to make the connection. See the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. We don't sell or share any of this, and we don't use it for ads.</p>
 
+  <h2>Signing in with Google (optional)</h2>
+  <p>You can sign in with your Google account in Settings. Everything except voice chat with other players in Quick match works without signing in.</p>
+  <ul>
+    <li><strong>What we get.</strong> Google gives Firebase your Google account ID, name, email address and a link to your profile picture. Firebase keeps them with your guest ID, which becomes your account. We use your email address only to show you which account you're signed in with, and to keep players we've banned out of Quick match. Other players never see your name, email or picture: they see your animal.</li>
+    <li><strong>What's saved with your account.</strong> Your settings (sounds, talking, showing colours at the start, the Voice chat switch) and the players you blocked, so they're the same on any phone where you sign in. Your age check stays on your phone.</li>
+    <li><strong>Signing out.</strong> Sign out in Settings at any time. The next online game uses a new guest ID.</li>
+    <li><strong>Deleting your account.</strong> In Settings, tap "Delete my account". This deletes your account and the settings saved with it straight away. You can also ask us by email: see <a href="https://anam23jafri.github.io/peekapeg/delete-account.html">how to delete your account</a>. If we banned your account from Quick match for breaking the voice chat rules, we keep a note of the ban (your email address) so it isn't undone by deleting the account and signing in again.</li>
+  </ul>
+
   <h2>Voice chat</h2>
-  <p>Online games can have voice chat, so you can talk to the other player while you play, like friends round a table. A game with a friend you invited has it when the friend who opened the game left the Voice chat switch on. A Quick match has it only when both players have the switch on, and only for players aged 13 and over.</p>
+  <p>Online games can have voice chat, so you can talk to the other player while you play, like friends round a table. A game with a friend you invited has it when the friend who opened the game left the Voice chat switch on. A Quick match has it only when both players have the switch on, are signed in with Google, and are aged 13 or over.</p>
   <ul>
     <li><strong>Your microphone starts off.</strong> You hear the other player straight away, but your microphone turns on only when you tap it, and your phone asks your permission first. You can turn it off, or mute the other player, at any time. Leaving the app turns your microphone off.</li>
     <li><strong>Video.</strong> You can also turn on your camera. With a friend you invited, they see you as soon as you do. In Quick match, video starts only when both players have turned on their cameras: your picture isn't sent until the other player's camera is on too, and their video stays blurred until you tap to show it.</li>
     <li><strong>Directly between the two phones.</strong> Sound and picture travel straight from your phone to the other player's, encrypted (WebRTC). They don't pass through our servers, and nothing is recorded or stored by us or anyone else.</li>
     <li><strong>Connection set-up.</strong> To connect, the two phones exchange short technical messages (network addresses and call settings) through the game's Firebase room. These are deleted when the game ends. Google's free STUN service helps each phone find its network address.</li>
     <li><strong>Your age.</strong> The first time you use voice chat in Quick match, the app asks for your birth month and year to check that you're 13 or older. The answer stays on your phone and is never sent to us.</li>
-    <li><strong>Reports and blocking.</strong> In Quick match you can report or block the other player. A report sends us the two random guest IDs, the game code, the reason you chose and the time, so we can act on it. It never includes a recording. We keep a report only as long as we need it to deal with it, and we may stop a guest ID from using Quick match if it breaks the voice chat rules. Blocking stays on your phone: that player isn't matched with you again.</li>
+    <li><strong>Reports and blocking.</strong> In Quick match you can report or block the other player. A report sends us the two random guest IDs, the game code, the reason you chose and the time, so we can act on it. It never includes a recording. We keep a report only as long as we need it to deal with it, and we may stop a guest ID or Google account from using Quick match if it breaks the voice chat rules. Blocking stays on your phone (and with your account, if you signed in): that player isn't matched with you again.</li>
   </ul>
 
   <h2>Talking</h2>
